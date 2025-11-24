@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABDELALI AMRANE – Créativité Interactive</title>
+  <style>
+    body { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #0b0b0b; color: #eee; }
+    header { padding: 80px 20px; text-align: center; background: linear-gradient(135deg, #ff0080, #00d0ff); color: #fff; }
+    header h1 { font-size: 3em; margin: 0.2em 0; }
+    header p.subtitle { font-size: 1.2em; margin: 0.5em 0 1.5em; }
+    .cta-btn { display: inline-block; padding: 15px 30px; background: #fff; color: #000; text-decoration: none; font-weight: bold; border-radius: 50px; transition: transform 0.3s; }
+    .cta-btn:hover { transform: scale(1.05); }
+    section { padding: 60px 20px; }
+    .container { max-width: 1000px; margin: auto; }
+    #services, #advantages, #contact { background: #111; }
+    h2 { text-align: center; color: #00d0ff; margin-bottom: 40px; }
+    .service-cards { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; }
+    .service-card { background: #222; padding: 20px; border-radius: 10px; flex: 1 1 250px; max-width: 300px; transition: 0.3s; }
+    .service-card:hover { transform: translateY(-10px); }
+    .service-card h3 { margin-top: 0; color: #ff0080; }
+    #advantages ul { max-width: 600px; margin: auto; list-style: none; padding: 0; }
+    #advantages li { background: #222; margin: 10px 0; padding: 15px; border-radius: 8px; }
+    #advantages li strong { display: block; color: #ff0080; margin-bottom: 5px; }
+    #contact form { display: flex; flex-direction: column; max-width: 500px; margin: auto; }
+    #contact input, #contact textarea { margin: 10px 0; padding: 12px; border: none; border-radius: 5px; }
+    #contact button { padding: 15px; background: #ff0080; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+    #contact button:hover { background: #00d0ff; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ABDELALI AMRANE</h1>
+  <p class="subtitle">Créateur de jeux interactifs et campagnes publicitaires</p>
+  <a href="#contact" class="cta-btn">Contactez-moi</a>
+</header>
+
+<section id="services">
+  <div class="container">
+    <h2>Nos Services</h2>
+    <div class="service-cards">
+      <div class="service-card">
+        <h3>Jeux Interactifs</h3>
+        <p>Développement de jeux sur mesure pour engager votre audience.</p>
+      </div>
+      <div class="service-card">
+        <h3>Campagnes Publicitaires</h3>
+        <p>Campagnes créatives en ligne et hors ligne pour booster votre marque.</p>
+      </div>
+      <div class="service-card">
+        <h3>Autres Prestations</h3>
+        <p>Design, animations, marketing, et bien plus encore.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="advantages">
+  <div class="container">
+    <h2>Pourquoi choisir ABDELALI AMRANE ?</h2>
+    <ul>
+      <li><strong>Créativité</strong> Des idées uniques pour vous démarquer.</li>
+      <li><strong>Expertise</strong> Maîtrise des outils modernes.</li>
+      <li><strong>Suivi</strong> Accompagnement personnalisé.</li>
+      <li><strong>Résultats</strong> Impact mesurable et efficace.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2>Contactez-moi</h2>
+    <p>Envoyez votre message :</p>
+    <form>
+      <input type="text" placeholder="Votre nom" required>
+      <input type="email" placeholder="Votre e-mail" required>
+      <textarea placeholder="Votre message" rows="4" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+</section>
+
+</body>
+</html>
